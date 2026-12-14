@@ -42,7 +42,6 @@ This project focuses on predicting house prices using Machine Learning technique
 - Living area has a strong influence on predictions.
 - Geographical location is also important.
 - Random Forest performed better than Linear Regression on the test dataset.
-
 ## Dataset
 King County House Sales Dataset:
 https://www.kaggle.com/datasets/harlfoxem/housesalesprediction
